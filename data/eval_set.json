@@ -1,0 +1,18 @@
+[
+  {
+    "query": "Which algorithm is best for exact keyword and rare identifier matching?",
+    "expected_keywords": ["BM25", "exact keyword"]
+  },
+  {
+    "query": "How do you merge rankings without normalizing raw similarity scores?",
+    "expected_keywords": ["Reciprocal Rank Fusion", "1 / (k + rank)"]
+  },
+  {
+    "query": "What metric gives 0.5 when the right result is second?",
+    "expected_keywords": ["Mean Reciprocal Rank", "0.5"]
+  },
+  {
+    "query": "Why use transformer vector representations for search?",
+    "expected_keywords": ["semantic similarity", "embeddings"]
+  }
+]
